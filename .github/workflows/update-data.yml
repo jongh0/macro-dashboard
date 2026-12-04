@@ -2,10 +2,14 @@ name: Update Dashboard Data
 
 on:
   schedule:
-    # 1시간마다 정각(UTC) 실행
-    - cron: '0 * * * *'
+    # 매시 23분(UTC) 실행 (정각 부하로 인한 GitHub Actions 지연/드롭 방지)
+    - cron: '23 * * * *'
   workflow_dispatch:
     # 수동 실행 허용 (Actions 탭에서 Run workflow 클릭)
+
+concurrency:
+  group: update-dashboard-data
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -41,5 +45,6 @@ jobs:
             echo "No data changes, skipping commit."
           else
             git commit -m "chore: update dashboard data [$(date -u '+%Y-%m-%d %H:%M')]"
+            git pull --rebase origin main
             git push
           fi
