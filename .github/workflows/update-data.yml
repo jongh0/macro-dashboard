@@ -1,11 +1,8 @@
 name: Update Dashboard Data
 
 on:
-  schedule:
-    # 매시 23분(UTC) 실행 (정각 부하로 인한 GitHub Actions 지연/드롭 방지)
-    - cron: '23 * * * *'
+  # 외부(Cloudflare Workers Cron)에서 workflow_dispatch로 트리거
   workflow_dispatch:
-    # 수동 실행 허용 (Actions 탭에서 Run workflow 클릭)
 
 concurrency:
   group: update-dashboard-data
