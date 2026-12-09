@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:05:00",
+  "updated": "2026-12-10T06:05:00",
   "dates": [
     "2025-12-09",
     "2025-12-10",
@@ -507,11 +507,11 @@
     33.7,
     31.3,
     29.3,
-    27.7,
-    27.7
+    28.5,
+    28.4
   ],
   "current": {
-    "score": 27.7,
+    "score": 28.4,
     "rating": "fear"
   },
   "source": "CNN Fear & Greed Index (Stock Market)"
