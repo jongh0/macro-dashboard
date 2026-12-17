@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:05:00",
+  "updated": "2026-12-18T02:05:00",
   "dates": [
     "2000-08-30",
     "2000-08-31",
@@ -13214,7 +13214,7 @@
     3.939,
     3.852,
     3.897,
-    3.622
+    3.612
   ],
   "source": "Yahoo Finance NG=F (Henry Hub Natural Gas Futures)"
 }
